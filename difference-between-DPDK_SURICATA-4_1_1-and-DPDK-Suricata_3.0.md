@@ -1,6 +1,8 @@
 ``
 
-DPDK Suricata 3.0 is
+# DPDK Suricata 3.0
+***
+
 1. proof of concept to run with 1 DPDK thread
 2. tested on host and guest os with Intel NIC
 3. DPDK version 2.0, 2.1 and 17.11
@@ -8,9 +10,11 @@ DPDK Suricata 3.0 is
 5. primitive zero-copy
 6. No support for reassembly in DPDK thread
 7. Primitive rule check
-8. 1 RX threads for multiple nix
+8. 1 RX threads for multiple niC
 
-DPDK Suricata 4.1.1 is
+# DPDK Suricata 4.1.1
+***
+
 
 version 
 1. DPDK 18.11.1
