@@ -10,7 +10,7 @@
 5. primitive zero-copy (single mbuf)
 6. No support for reassembly in DPDK thread
 7. Primitive rule check (type or protocol only)
-8. 1 RX threads for multiple NIC
+8. 1 RX threads for multiple NIC for 1G NIC and 1:1 for RX thread for 10G and more
 
 # DPDK Suricata 4.1.1
 ***
